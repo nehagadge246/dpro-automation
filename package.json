@@ -1,0 +1,23 @@
+{
+  "name": "dpro-automation",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test tests/dpro-homepage.spec.ts",
+    "test:discovery": "playwright test tests/discovery/site-discovery.spec.ts",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:desktop": "playwright test --project=desktop-chromium",
+    "test:mobile": "playwright test --project=mobile-chromium",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen https://stage.dpro.diabetes.org",
+    "test:homepage": "playwright test tests/dpro-homepage.spec.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.0.0",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.6.0"
+  }
+}
